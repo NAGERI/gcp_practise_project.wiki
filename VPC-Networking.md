@@ -59,5 +59,17 @@ gcloud compute firewall-rules create privatenet-allow-icmp-ssh-rdp --direction=I
 gcloud compute firewall-rules list --sort-by=NETWORK
 
 #Create the managementnet-us-vm instance
+gcloud compute instances create managementnet-us-vm --zone=us-central1-c --machine-type=f1-micro --subnet=privatesubnet-us && \
+
+#Create the privatenet-us-vm instance
+gcloud compute instances create privatenet-us-vm --zone=us-central1-c --machine-type=f1-micro --subnet=privatesubnet-us && \
+gcloud compute instances list --sort-by=ZONE
+
+#Testing the connections from mynet-us-vm
+ping -c 3 104.154.243.118 
+ping -c 3 34.78.146.224
+ping -c 3 34.68.10.158
+ping -c 3
+
 
 ```
