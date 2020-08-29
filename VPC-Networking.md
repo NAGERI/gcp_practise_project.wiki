@@ -69,7 +69,4 @@ gcloud compute instances list --sort-by=ZONE
 ping -c 3 104.154.243.118 
 ping -c 3 34.78.146.224
 ping -c 3 34.68.10.158
-ping -c 3
-
-
 ```
