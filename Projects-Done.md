@@ -10,3 +10,4 @@ Introduction to Containers and docker
 ### Kubernetes Basics v1.6 
 Elastic Google Cloud Infrastructure: Scaling and Automation
 ### Virtual Private Networks (VPN)
+### Configuring an HTTP Load Balancer with Autoscaling 
