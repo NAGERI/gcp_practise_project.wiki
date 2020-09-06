@@ -7,4 +7,6 @@
 Course: Google Cloud Platform Fundamentals - Core Infrastructure
 GCP Fundamentals: Getting Started with Kubernetes Engine - 
 Introduction to Containers and docker
-Kubernetes Basics v1.6 
+###Kubernetes Basics v1.6 
+Elastic Google Cloud Infrastructure: Scaling and Automation
+###Virtual Private Networks (VPN)
