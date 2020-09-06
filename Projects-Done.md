@@ -11,7 +11,7 @@ Introduction to Containers and docker
 Elastic Google Cloud Infrastructure: Scaling and Automation
 ### Virtual Private Networks (VPN)
 ### Configuring an HTTP Load Balancer with Autoscaling 
-
+### Automating the Deployment of Infrastructure Using Deployment Manager
 Course: Getting Started With Application Development on Google Cloud
 ##Module: Best Practices for Using Cloud Datastore
 ### App Dev: Storing Application Data in Cloud Datastore v1.1 
