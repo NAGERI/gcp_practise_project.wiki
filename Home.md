@@ -5,3 +5,5 @@ Listing available accounts and projects
 
 `gcloud config list project`
 
+To set your Cloud Platform project in this session use `gcloud config set project [PROJECT_ID]`
+
