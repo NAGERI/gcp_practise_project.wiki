@@ -64,7 +64,11 @@ resources:
 
 
 ```
+
 Deployment preview
+
 `gcloud deployment-manager deployments create dminfra --config=config.yaml --preview`
+
 To create the deployment:
+
 `gcloud deployment-manager deployments update dminfra`
