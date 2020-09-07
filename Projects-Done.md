@@ -23,4 +23,8 @@ Course: Getting Started With Application Development on Google Cloud
 
 ### Google Cloud Fundamentals: Getting Started with GKE 
 
+Google Cloud Fundamentals for AWS Professionals
+
 ### Google Cloud Fundamentals: Getting Started with Deployment Manager and Cloud Monitoring 
+
+### Google Cloud Fundamentals: Getting Started with BigQuery 
