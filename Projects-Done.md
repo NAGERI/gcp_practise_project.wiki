@@ -22,3 +22,5 @@ Course: Getting Started With Application Development on Google Cloud
 ### App Dev: Storing Image and Video Files in Cloud Storage v1.1
 
 ### Google Cloud Fundamentals: Getting Started with GKE 
+
+### Google Cloud Fundamentals: Getting Started with Deployment Manager and Cloud Monitoring 
