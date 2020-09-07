@@ -20,3 +20,5 @@ Course: Getting Started With Application Development on Google Cloud
 ### App Dev: Storing Application Data in Cloud Datastore v1.1 
 
 ### App Dev: Storing Image and Video Files in Cloud Storage v1.1
+
+### Google Cloud Fundamentals: Getting Started with GKE 
