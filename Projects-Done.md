@@ -32,3 +32,6 @@ Google Cloud Fundamentals for AWS Professionals
 
 Google Cloud Platform Big Data and Machine Learning Fundamentals
 ### Explore a BigQuery Public Dataset 
+
+App Deployment, Debugging, and Performance on Google Cloud
+### App Dev - Deploying the Application into Kubernetes Engine: Java 
