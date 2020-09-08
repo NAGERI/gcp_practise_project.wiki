@@ -28,3 +28,7 @@ Google Cloud Fundamentals for AWS Professionals
 ### Google Cloud Fundamentals: Getting Started with Deployment Manager and Cloud Monitoring 
 
 ### Google Cloud Fundamentals: Getting Started with BigQuery  (Not working)
+
+
+Google Cloud Platform Big Data and Machine Learning Fundamentals
+### Explore a BigQuery Public Dataset 
