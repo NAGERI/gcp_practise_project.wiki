@@ -35,3 +35,5 @@ Google Cloud Platform Big Data and Machine Learning Fundamentals
 
 App Deployment, Debugging, and Performance on Google Cloud
 ### App Dev - Deploying the Application into Kubernetes Engine: Java 
+
+### Predict Visitor Purchases with a Classification Model with BigQuery ML
