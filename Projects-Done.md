@@ -37,3 +37,6 @@ App Deployment, Debugging, and Performance on Google Cloud
 ### App Dev - Deploying the Application into Kubernetes Engine: Java 
 
 ### Predict Visitor Purchases with a Classification Model with BigQuery ML
+
+Google Cloud Platform Fundamentals - Core Infrastructure
+### GCP Fundamentals: Getting Started with Compute Engine
