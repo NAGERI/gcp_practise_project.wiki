@@ -40,3 +40,4 @@ App Deployment, Debugging, and Performance on Google Cloud
 
 Google Cloud Platform Fundamentals - Core Infrastructure
 ### GCP Fundamentals: Getting Started with Compute Engine
+### GCP Fundamentals: Getting Started with Cloud Storage and Cloud SQL
